@@ -1,0 +1,8 @@
+{
+  "name": "service-worker-lifecycle",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve public -p 8090",
+    "build": "mkdir -p dist && cp -R public/* dist/"
+  }
+}
