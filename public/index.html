@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="shell-version" content="v3" />
+    <title>SW lifecycle</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 30rem;
+        margin: 2rem auto;
+      }
+      pre {
+        background: #f8fafc;
+        padding: 0.75rem;
+        font-size: 0.85rem;
+      }
+      button {
+        margin-right: 0.5rem;
+        margin-top: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>lifecycle без Workbox</h1>
+    <p>Версия shell: <strong id="shell">—</strong></p>
+    <pre id="log" aria-live="polite"></pre>
+    <button type="button" id="reload">перезагрузить страницу</button>
+    <button type="button" id="skip" hidden>skipWaiting + claim</button>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
